@@ -2,9 +2,9 @@ name: Build Docker Image & Publish to Docker Hub
 
 on:
   schedule:
-    - cron: '0 0 * * 0'
+    - cron: "0 0 * * 0"
   push:
-    branches: [ "main" ]
+    branches: ["main"]
 
 jobs:
   build:
@@ -12,9 +12,9 @@ jobs:
     strategy:
       matrix:
         # Supported PHP versions
-        php-version: [ '8.2', '8.3', '8.4' ]
+        php-version: ["8.2", "8.3", "8.4", "8.5"]
         # Supported Node.js versions
-        node-version: [ '20', '22', '24' ]
+        node-version: ["20", "22", "24"]
 
     steps:
       - uses: actions/checkout@v4
