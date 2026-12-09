@@ -35,6 +35,7 @@ RUN docker-php-ext-install zip
 RUN docker-php-ext-install bcmath
 RUN docker-php-ext-install exif
 RUN docker-php-ext-install intl
+RUN docker-php-ext-install pcntl
 RUN apk --no-cache add libsodium-dev && docker-php-ext-install sodium
 
 # Install GD extension
